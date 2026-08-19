@@ -1,0 +1,18 @@
+[
+  {
+    "id": "shoe-001",
+    "name": "Runner Classic",
+    "description": "Lightweight running shoes, breathable mesh.",
+    "price_cents": 7999,
+    "currency": "usd",
+    "image": "https://via.placeholder.com/300x200?text=Runner+Classic"
+  },
+  {
+    "id": "shoe-002",
+    "name": "Street Sneaker",
+    "description": "Stylish everyday sneakers.",
+    "price_cents": 8999,
+    "currency": "usd",
+    "image": "https://via.placeholder.com/300x200?text=Street+Sneaker"
+  }
+]
